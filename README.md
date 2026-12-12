@@ -28,7 +28,7 @@ A Canvas-style dashboard for Brightspace with what-if grades and optional Grades
 
 </details>
 
-### [LB3 Android Port](https://github.com/rishabh-mohan/LB3_Android) · Static recompilation
+### <img src="./lb3-icon.svg" alt="" width="24"> [LB3 Android Port](https://github.com/rishabh-mohan/LB3_Android) · Static recompilation
 
 A clean-room ARM64 Android port of LEGO Batman 3: Beyond Gotham (PC). A Python recompiler lifts the x86 binaries from your own copy into C, with its own VM, Win32 replacements and a Direct3D 9 to Vulkan bridge. No game files are included. Inspired by Toby’s [LBM_Android](https://github.com/ttom795/LBM_Android).
 
