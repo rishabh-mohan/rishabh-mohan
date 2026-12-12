@@ -7,11 +7,15 @@
 </picture>
 </h1>
 
-I’m a Purdue CS student (B.S. May 2029) interested in algorithms and machine intelligence. I build tools for problems I run into, from planning classes to editing game content.
+I’m a Purdue CS student (B.S. May 2029) and co-founder of [Retained](https://retained.space), interested in algorithms and machine intelligence. I build tools for problems I run into, from planning classes to studying for exams.
 
 **Portfolio:** [rishabh-mohan.github.io](https://rishabh-mohan.github.io/)
 
 ## Selected projects
+
+### <img src="https://retained.space/icon.svg" alt="" width="24"> [Retained](https://retained.space) · AI tutor, co-founder
+
+Upload a syllabus, notes and course files, and Retained builds a tutored course from them. Each answer stays locked until you attempt the problem, a symbolic math engine checks your work, and spaced reviews bring topics back.
 
 ### <img src="./brightspace-icon.png" alt="" width="24"> [Brightspace Canvas Wrapper](https://github.com/rishabh-mohan/brightspace-canvas-wrapper) · Chrome and Firefox extension
 
@@ -23,6 +27,10 @@ A Canvas-style dashboard for Brightspace with what-if grades and optional Grades
 ![Brightspace Canvas Wrapper dashboard with demo course cards and a weekly task tracker](./brightspace-demo-dashboard.png)
 
 </details>
+
+### [LB3 Android Port](https://github.com/rishabh-mohan/LB3_Android) · Static recompilation
+
+A clean-room ARM64 Android port of LEGO Batman 3: Beyond Gotham (PC). A Python recompiler lifts the x86 binaries from your own copy into C, with its own VM, Win32 replacements and a Direct3D 9 to Vulkan bridge. No game files are included. Inspired by Toby’s [LBM_Android](https://github.com/ttom795/LBM_Android).
 
 ### <img src="./d31-icon.png" alt="" width="24"> [d31](https://github.com/rishabh-mohan/d31) + <img src="./pack-studio-icon.png" alt="" width="24"> [Pack Studio](https://github.com/rishabh-mohan/pack-studio) · Game engine and editor
 
@@ -40,22 +48,13 @@ d31 gameplay and the Pack Studio home screen.
 
 </details>
 
-### <img src="https://www.royalroad.com/favicon.ico" alt="" width="24"> [rr-scraper](https://github.com/rishabh-mohan/rr-scraper) · Node.js CLI
+## Open source contributions
 
-A CLI for reading serialized fiction offline: export a story as TXT, PDF, or EPUB, with per-chapter retries, atomic writes, and reruns that fetch only what’s missing.
+- **[LNReader](https://github.com/lnreader/lnreader)**, a light novel reader for Android: [opening Global Search from the Browse tab](https://github.com/lnreader/lnreader/pull/2388) (merged) and a [per-novel glossary](https://github.com/lnreader/lnreader/pull/2389) for fixing translated names (in review).
 
-<details>
-<summary>View terminal demo</summary>
+## More projects
 
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./rr-scraper-demo-still.svg">
-  <img src="./rr-scraper-demo.svg" alt="Condensed terminal replay for Mother of Learning with example paths, three search results, and all 109 chapters exported as one EPUB in a scrolling terminal." width="650">
-</picture>
-
-</details>
-
-## Experiments
-
+- **[rr-scraper](https://github.com/rishabh-mohan/rr-scraper)**: a CLI that saves serialized fiction for offline reading as TXT, PDF or EPUB.
 - **[Purdue Registration Planner](https://github.com/rishabh-mohan/purdue-registration-planner)**: a browser extension prototype that previews weekly schedules, flags overlaps, and compares alternatives by start time, gap length, and how many days you’d be on campus.
 - **[Gemini Bridge](https://github.com/rishabh-mohan/hydrogen-bridge)**: a local OpenAI-compatible server that lets the OpenCode coding agent use an organization’s Gemini Enterprise models, with 30 tests in CI.
 
