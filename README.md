@@ -7,7 +7,7 @@
 </picture>
 </h1>
 
-I’m a Purdue CS student (B.S. May 2029) interested in algorithms and machine intelligence. I build tools for problems I run into, such as planning classes and fixing web pages. I’m currently working on [Beeline](https://rishabh-mohan.github.io/beeline/).
+I’m a Purdue CS student (B.S. May 2029) interested in algorithms and machine intelligence. I build tools for problems I run into, such as planning classes and fixing web pages.
 
 **Portfolio:** [rishabh-mohan.github.io](https://rishabh-mohan.github.io/)
 
@@ -15,11 +15,25 @@ I’m a Purdue CS student (B.S. May 2029) interested in algorithms and machine i
 
 ### <img src="./beeline-icon.svg" alt="" width="24"> [Beeline](https://rishabh-mohan.github.io/beeline/) · Visual feedback for coding agents
 
-Pin a note on any part of your local site, send it to Claude Code or Codex, and review the change on the page. A Chrome extension draws the pins and a Windows desktop app passes them to your agent. Beeline is in private preview. You can [try the demo](https://rishabh-mohan.github.io/beeline/) on its site.
+Pin a note on any part of your local site, send it to Claude Code or Codex, and review the change on the page.
+
+- Queue notes across a whole page, then send them to your agent together.
+- See which element your agent is working on, and approve each change where it happened.
+- Undo the last batch, with a warning if you have edited a file since.
+- No code to add to your site. It works with any framework served from your own computer.
+
+A Chrome extension draws the pins, and a Windows desktop app built with Rust and Tauri passes them to your agent. Beeline is in private preview. You can [try the demo](https://rishabh-mohan.github.io/beeline/) on its site.
 
 ### <img src="./brightspace-icon.png" alt="" width="24"> [Brightspace Canvas Wrapper](https://github.com/rishabh-mohan/brightspace-canvas-wrapper) · Chrome and Firefox extension
 
-A Canvas-style dashboard for Brightspace with what-if grades and optional Gradescope and Ed Discussion integrations. It puts courses, assignments, grades, and the calendar in one interface. Published on the [Chrome Web Store](https://chromewebstore.google.com/detail/brightspace-canvas-wrappe/ediicphlmlkiglmhnmfdkinefbnbckbp) and [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/brightspace-canvas-wrapper/).
+A Canvas-style dashboard for Brightspace with what-if grades and optional Gradescope and Ed Discussion integrations. About 20 people use it.
+
+- Courses, assignments, grades and the calendar in one interface.
+- Gradescope and Ed Discussion work merged in, without duplicate reminders.
+- What-if grades that follow the gradebook’s drop rules.
+- Runs in the browser with the student’s own sign-in, and sends no data anywhere else.
+
+Published on the [Chrome Web Store](https://chromewebstore.google.com/detail/brightspace-canvas-wrappe/ediicphlmlkiglmhnmfdkinefbnbckbp) and [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/brightspace-canvas-wrapper/).
 
 <details>
 <summary>View dashboard</summary>
@@ -34,7 +48,7 @@ A clean-room ARM64 Android port of LEGO Batman 3: Beyond Gotham (PC). A Python r
 
 ### <img src="./d31-icon.png" alt="" width="24"> [d31](https://github.com/rishabh-mohan/d31) + <img src="./pack-studio-icon.png" alt="" width="24"> [Pack Studio](https://github.com/rishabh-mohan/pack-studio) · Game engine and editor
 
-d31 is an independent Dart and Flutter reimplementation of Korean Student Simulator’s 31-Day Mode; no original game assets are included. The engine reads the calendar, locations, items, and branching events from JSON packs, so a new campaign can run without changes to the engine. Pack Studio is the Android editor for those packs and validates them with the game engine.
+An independent Flutter rebuild of Korean Student Simulator’s 31-Day Mode, with no original game assets. Campaigns are JSON packs, and Pack Studio is the Android editor for them.
 
 <details>
 <summary>View d31 and Pack Studio</summary>
@@ -54,10 +68,10 @@ d31 gameplay and the Pack Studio home screen.
 
 ## More projects
 
-- **[rr-scraper](https://github.com/rishabh-mohan/rr-scraper)**: a CLI that saves serialized fiction for offline reading as TXT, PDF or EPUB.
 - **[Better Google Home](https://github.com/rishabh-mohan/better-google-home)**: a Nest Hub-style interface for a Lenovo Smart Display, with timers, recipes and a morning briefing. It runs on LANovo and Home Assistant.
-- **[Purdue Registration Planner](https://github.com/rishabh-mohan/purdue-registration-planner)**: a browser extension prototype that previews weekly schedules, flags overlaps, and compares alternatives by start time, gap length, and how many days you’d be on campus.
-- **[Gemini Bridge](https://github.com/rishabh-mohan/hydrogen-bridge)**: a local OpenAI-compatible server that lets the OpenCode coding agent use an organization’s Gemini Enterprise models, with 30 tests in CI.
+- **[rr-scraper](https://github.com/rishabh-mohan/rr-scraper)**: a CLI that saves serialized fiction for offline reading as TXT, PDF or EPUB.
+- **[Purdue Registration Planner](https://github.com/rishabh-mohan/purdue-registration-planner)**: a browser extension prototype that previews weekly schedules and flags overlaps.
+- **[Gemini Bridge](https://github.com/rishabh-mohan/hydrogen-bridge)**: a local OpenAI-compatible server that lets the OpenCode coding agent use an organization’s Gemini Enterprise models.
 
 [More on GitHub →](https://github.com/rishabh-mohan?tab=repositories)
 
