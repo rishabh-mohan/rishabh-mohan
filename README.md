@@ -7,15 +7,15 @@
 </picture>
 </h1>
 
-I’m a Purdue CS student (B.S. May 2029) and co-founder of [Retained](https://retained.space), interested in algorithms and machine intelligence. I build tools for problems I run into, from planning classes to studying for exams.
+I’m a Purdue CS student (B.S. May 2029) interested in algorithms and machine intelligence. I build tools for problems I run into, such as planning classes and fixing web pages. I’m currently working on [Beeline](https://rishabh-mohan.github.io/beeline/).
 
 **Portfolio:** [rishabh-mohan.github.io](https://rishabh-mohan.github.io/)
 
 ## Selected projects
 
-### <img src="https://retained.space/icon.svg" alt="" width="24"> [Retained](https://retained.space) · AI tutor, co-founder
+### <img src="./beeline-icon.svg" alt="" width="24"> [Beeline](https://rishabh-mohan.github.io/beeline/) · Visual feedback for coding agents
 
-Upload a syllabus, notes and course files, and Retained builds a tutored course from them. Each answer stays locked until you attempt the problem, a symbolic math engine checks your work, and spaced reviews bring topics back.
+Pin a note on any part of your local site, send it to Claude Code or Codex, and review the change on the page. A Chrome extension draws the pins and a Windows desktop app passes them to your agent. Beeline is in private preview. You can [try the demo](https://rishabh-mohan.github.io/beeline/) on its site.
 
 ### <img src="./brightspace-icon.png" alt="" width="24"> [Brightspace Canvas Wrapper](https://github.com/rishabh-mohan/brightspace-canvas-wrapper) · Chrome and Firefox extension
 
@@ -55,6 +55,7 @@ d31 gameplay and the Pack Studio home screen.
 ## More projects
 
 - **[rr-scraper](https://github.com/rishabh-mohan/rr-scraper)**: a CLI that saves serialized fiction for offline reading as TXT, PDF or EPUB.
+- **[Better Google Home](https://github.com/rishabh-mohan/better-google-home)**: a Nest Hub-style interface for a Lenovo Smart Display, with timers, recipes and a morning briefing. It runs on LANovo and Home Assistant.
 - **[Purdue Registration Planner](https://github.com/rishabh-mohan/purdue-registration-planner)**: a browser extension prototype that previews weekly schedules, flags overlaps, and compares alternatives by start time, gap length, and how many days you’d be on campus.
 - **[Gemini Bridge](https://github.com/rishabh-mohan/hydrogen-bridge)**: a local OpenAI-compatible server that lets the OpenCode coding agent use an organization’s Gemini Enterprise models, with 30 tests in CI.
 
